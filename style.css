@@ -1,3 +1,7 @@
+html {
+    height: 100%;
+}
+
 * {
     font-family: 'Roboto', sans-serif, Arial;
 }
@@ -6,27 +10,33 @@ body {
     display: flex;
     flex-direction: column;
     margin: 0;
+    height: 100%;
 }
 
 .hero {
-    padding: 10px 400px 40px;
+    padding: 10px 400px 100px;
     display: flex;
     flex-direction: column;
     background-color: #1F2937;
     color: #F9FAF8;
     gap: 50px;
+    height: 100%;
 }
 
 .header {
     display: flex;
     justify-content: space-between;
+    gap: 150px;
 
 }
 
 .main {
     display: flex;
     justify-content: space-between;
-    gap: 50px;
+    gap: 100px;
+    height: fit-content;
+    flex: 1;
+    height: 100%;
 }
 
 #logo {
@@ -44,7 +54,7 @@ button {
 ul {
     list-style: none;
     display: flex;
-    gap: 20px;
+    gap: 30px;
     padding: 0;
     margin: 0;
 }
@@ -53,6 +63,12 @@ ul {
     font-size: 48px;
     font-weight: 900;
     margin: 0;
+}
+
+.title {
+    width: 100;
+    height: auto;
+    flex: 1;
 }
 
 p, a{
@@ -65,14 +81,22 @@ a {
     text-decoration: none;
 }
 
-img {
-    background-color: grey;
+.placeholder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    background-color: #e5e7eb82;
+    width: 600;
+    height: 600;
+    flex: 1;
+    padding: 10px;
 }
 
 .information {
     display: flex;
     flex-direction: column;
-    padding: 10px 400px 40px;
+    padding: 10px 500px 100px;
     align-items: stretch;
     justify-content: space-between;
     gap: 30px;
@@ -105,7 +129,7 @@ img {
 }
 
 .quote {
-    padding: 100px 400px 100px;
+    padding: 100px 500px 100px;
     background-color: #E5E7EB;
 }
 
@@ -120,4 +144,40 @@ img {
     font-size: 24px;
     font-weight: 900;
     text-align: right;
+}
+
+.action {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 400px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+    background-color: #3882F6;
+    color: #F9FAF8;
+    flex: 1;
+    padding: 50px 100px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+#text {
+    flex: 1;
+}
+
+#big {
+    font-weight: 900;
+    font-size: 24px;
+}
+
+#sign-up {
+    padding: 6px 35px;
+    border-radius: 5px;
+    height: fit-content;
+    font-weight: 900;
+    border: 2px solid #F9FAF8;
 }
